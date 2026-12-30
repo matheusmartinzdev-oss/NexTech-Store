@@ -1,26 +1,53 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NexTech Store - Loja de peças eletrônicas</title>
-    <style>
-        .boasVindas {
-            text-align: center;
-            margin-top: 50px;
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NexTech Store - Loja de peças eletrônicas</title>
+        <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #222;
         }
         .menu {
             display: flex;
             /* Gap: Espaçamento entre os itens de um container */
             gap: 30px;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
             color: white;
         }
-        .footer {
+        nav a {
+            text-decoration: none;
+            color: white;
+
+            border: 1px solid #0066ff;
+            padding: 10px 20px;
+            border-radius: 8px;
+
+            transition: 0.3s;
+        }
+        nav a:hover {
+            text-decoration: underline;
+            background-color: white;
+            color: #06f;    
+        }
+        .boasVindas {
             text-align: center;
             margin-top: 50px;
-            /* Padding: Criar um espaçamento interno entre o conteúdo de um elemento e suas bordas. */
-            padding: 20px;
-            background-color: #f0f0f0;
+            color: white;
+            background-color: #333;
+        }
+        .produtos {
+            text-align: center;
+            margin-top: 50px;
+            color: white;
+            background-color: #333;
         }
         .catalogo {
             display: flex;
@@ -33,6 +60,7 @@
             border: 1px solid #ccc;
             border-radius: 10px;
             text-align: center;
+            background-color: #f9f9f9;
         }
         
         .produto img {
@@ -48,6 +76,13 @@
             border: none;
             border-radius: 5px;
             cursor: pointer;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            /* Padding: Criar um espaçamento interno entre o conteúdo de um elemento e suas bordas. */
+            padding: 20px;
+            background-color: #f0f0f0;
         }
     </style>
 </head>
@@ -67,7 +102,7 @@
     
     <main>
         <section class="boasVindas">
-            <h2>Bem-vindo à NexTech Store</h2>
+            <h1>Bem-vindo à NexTech Store</h1>
             <p>Encontre as melhores peças eletrônicas para sua necessidade.</p>
         </section>
     </main>
@@ -75,7 +110,7 @@
     
     <main>
         <section class="produtos">
-            <h2>Produtos</h2>
+            <h2>Produtos em Destaque</h2>
             <p>Confira nossa seleção de peças eletrônicas.</p>
         </section>
 
