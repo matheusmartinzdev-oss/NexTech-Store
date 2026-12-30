@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexTech Store - Loja de peças eletrônicas</title>
+    <style>
+        .boasVindas {
+            text-align: center;
+            margin-top: 50px;
+        }
+        .menu {
+            display: flex;
+            /* Gap: Espaçamento entre os itens de um container */
+            gap: 30px;
+            color: white;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            /* Padding: Criar um espaçamento interno entre o conteúdo de um elemento e suas bordas. */
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+        .catalogo {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .produto {
+            width: 220px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .produto img {
+            width: 200px;
+            height: 200px;
+            object-fit: contain;
+        }
+
+        .produto button {
+            padding: 10px 20px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header style="background-color: #333; padding: 20px;">
+        <h1 style="color: white;">NexTech Store</h1>
+        <nav>
+            <ul>
+                <div class="menu">    
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#">Produtos</a></li>
+                    <li><a href="#">Contato</a></li>
+                </div>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="boasVindas">
+            <h2>Bem-vindo à NexTech Store</h2>
+            <p>Encontre as melhores peças eletrônicas para sua necessidade.</p>
+        </section>
+    </main>
+    
+    
+    <main>
+        <section class="produtos">
+            <h2>Produtos</h2>
+            <p>Confira nossa seleção de peças eletrônicas.</p>
+        </section>
+
+        <div class="catalogo">
+            
+            <div class="produto">
+            <img src="imagens/teclado.jpg" alt="Teclado Gamer">
+            <h3>Teclado Gamer</h3>
+            <p>R$ 249,90</p>
+            <button>Comprar</button>
+            </div> 
+            
+            <div class="produto">
+            <img src="imagens/mouse.jpg" alt="Mouse Gamer">
+            <h3>Mouse Gamer</h3>
+            <p>R$ 199,90</p>
+            <button>Comprar</button>
+            </div> 
+
+            <div class="produto">
+            <img src="imagens/monitor.jpg" alt="Monitor Gamer">
+            <h3>Monitor Gamer</h3>
+            <p>R$ 899,90</p>
+            <button>Comprar</button>
+            </div> 
+
+            <div class="produto">
+            <img src="imagens/fone.jpg" alt="Fone de Ouvido Gamer">
+            <h3>Fone de Ouvido Gamer</h3>
+            <p>R$ 149,90</p>
+            <button>Comprar</button>
+            </div> 
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2023 NexTech Store. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
